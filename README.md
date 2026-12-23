@@ -11,7 +11,7 @@ I’m open to full-time roles, contract work, and consulting projects.
 - **AI workflow design and automation.** Custom API connections between the systems you already run, plus the automated steps in between.
 - **Executive AI coaching.** Founders and CEOs, working inside their real tools and daily workflows, starting with the work already on their plate this week.
 - **Process mapping and playbooks.** I document how the work actually gets done, then turn it into playbooks a team can run. Nothing falls apart when things scale or someone leaves.
-- **Escalation management and quarter-end execution.** When high value deals get stuck, I get them moving.
+
 
 ### Selected work
 
